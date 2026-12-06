@@ -1,0 +1,40 @@
+hash-format = "sha256"
+
+[[files]]
+file = "lumineria-defaults/options.txt"
+hash = "322a689812b3ba89f0e4b515e79ca32b6d857f586dd2f6e819571527473a9338"
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "ca7e831562de1a2207be9a1a6eee3821d766ee72679700ce4bd4ca78c6102786"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "8b8bd0d850e997ae5c80d40b1da0d0b04fa08d64a11e6b140bad3f073c6c0434"
+metafile = true
+
+[[files]]
+file = "mods/kondra-creatures-1-0-0-fabric-1-21-1.pw.toml"
+hash = "9d1387c48ab71cca876fd3b02df1a6c4c07d8923330bd9a63b1ca688f3b3e21b"
+metafile = true
+
+[[files]]
+file = "mods/lumineriabase-fabric-mc1-21-1-1-0-0.pw.toml"
+hash = "39cb4411db4b722fd3234e1da19ac85b8a484627b24c15502d9fcdbc3c7cb4fb"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "62f164a7b7c8731436389dc1855862d1eb1fa73fd76407b0fb8d129b7b6f00a9"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "2e2c1b47b513663871e71c89a699c66ac9fcc97633f007ed064ce4410f220f5a"
+metafile = true
+
+[[files]]
+file = "mods/player-animation-library.pw.toml"
+hash = "2b3b95b6eb21e63ab4cf896e943ad2b447f29b8ce809cf65804b65f8e7c08e9f"
+metafile = true

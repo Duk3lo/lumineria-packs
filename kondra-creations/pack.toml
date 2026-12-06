@@ -1,0 +1,13 @@
+name = "kondra-creations"
+author = "Lumineria"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "9a686bee7ebedd24d559ebe90dd6ede3c59fd1e36bca448d85254f8a3cd7716f"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.1"
