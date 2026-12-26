@@ -1,0 +1,9 @@
+filename = "kondra-creatures-1.0.0-fabric-1.21.1.jar"
+name = "kondra-creatures-1.0.0-fabric-1.21.1"
+side = "both"
+website = "https://github.com/KondraCreations"
+
+[download]
+hash = "f6b16f3196617da28317f5c5a1c1d7dd3626288fa8e35572c94eae0155a88c73"
+hash-format = "sha256"
+url = "https://github.com/KondraCreations/mods-publicos/releases/download/kondra-creatures-v1.0.0-beta.1/kondra-creatures-1.0.0-fabric-1.21.1.jar"

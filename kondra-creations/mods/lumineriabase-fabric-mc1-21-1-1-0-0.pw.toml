@@ -1,0 +1,8 @@
+name = "lumineriabase-fabric-mc1.21.1-1.0.0"
+filename = "lumineriabase-fabric-mc1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Duk3lo/LumineriaMod/releases/download/latest/lumineriabase-fabric-mc1.21.1-1.0.0.jar"
+hash-format = "sha256"
+hash = "6bdf4e03b335c966be9ede3857526fb3e06e0daa52b21df89dd548beee4dce5d"

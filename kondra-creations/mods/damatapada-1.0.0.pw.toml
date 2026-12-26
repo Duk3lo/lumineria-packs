@@ -1,0 +1,9 @@
+name = "damatapada-1.0.0"
+filename = "damatapada-1.0.0.jar"
+side = "both"
+website = "https://github.com/KondraCreations"
+
+[download]
+url = "https://duk3lo.github.io/lumineria-packs/kondra-creations/_jars/mods/damatapada-1.0.0.jar"
+hash-format = "sha256"
+hash = "1531fbad39887a0558fb6151687e453e258f56e79a2a1f82cc1cad5bd06d6bbf"
